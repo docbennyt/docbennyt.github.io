@@ -1,6 +1,7 @@
 /* Photographic layout for the Enactus field note only. No image blur or face masking. */
-.journal .journal-article-head.enactus-story-head{position:relative;isolation:isolate}
-.journal .enactus-story-head::before{content:"";position:absolute;z-index:-1;inset:0 0 0 36%;pointer-events:none;background:linear-gradient(90deg,#101113 0%,rgba(16,17,19,.65) 45%,rgba(16,17,19,.26) 100%),linear-gradient(0deg,#101113 0%,transparent 38%,transparent 72%,#101113 100%),url("../img/blog/enactus/enactus-team-photo.webp") center/cover no-repeat;opacity:.42;border-radius:12px}
+.journal .journal-article-head.enactus-story-head{position:relative;isolation:isolate;width:100%;max-width:1000px;box-sizing:border-box}
+.journal .enactus-story-head h1{max-width:54rem}
+.journal .enactus-story-head::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(90deg,#101113 0%,rgba(16,17,19,.86) 28%,rgba(16,17,19,.40) 66%,rgba(16,17,19,.18) 100%),linear-gradient(0deg,#101113 0%,transparent 27%,transparent 80%,#101113 100%),url("../img/blog/enactus/enactus-team-photo.webp") center 42%/cover no-repeat;opacity:.48;border-radius:12px}
 .journal .journal-article-cover.enactus-team-cover{width:100%;max-width:1000px;margin:0 0 clamp(18px,3vw,36px);padding:0;background:transparent;border:0;overflow:visible}
 .journal .enactus-team-cover img,.journal .enactus-inline-photo img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;max-height:none;border-radius:10px}
 .journal .journal-feature--outreach{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);max-width:none;gap:clamp(1.25rem,4vw,3rem)}
